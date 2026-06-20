@@ -1,0 +1,2 @@
+/home/thales/Projetos/ClientVendorAuth/ClientVendorAuth/bin/Release/net10.0/linux-x64/publish/appsettings.json
+/home/thales/Projetos/ClientVendorAuth/ClientVendorAuth/bin/Release/net10.0/linux-x64/publish/ClientVendorAuth

@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ClientVendorAuth/1.0.0": {
+        "dependencies": {
+          "VendorAuthentication": "1.1.0"
+        },
+        "runtime": {
+          "ClientVendorAuth.dll": {}
+        }
+      },
+      "VendorAuthentication/1.1.0": {
+        "runtime": {
+          "lib/net10.0/VendorAuthentication.dll": {
+            "assemblyVersion": "1.1.0.0",
+            "fileVersion": "1.1.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ClientVendorAuth/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "VendorAuthentication/1.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zgrItjG2NAfYe74SPzdXVmIbAXzyq+V5s/1hl8ikQneNAYMCCSo0hlVXSP5+jWkk89cb1iaT2g3Vo3GxxcQGKw==",
+      "path": "vendorauthentication/1.1.0",
+      "hashPath": "vendorauthentication.1.1.0.nupkg.sha512"
+    }
+  }
+}

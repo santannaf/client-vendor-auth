@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "UJs6qiXPZjU=",
+  "success": true,
+  "projectFilePath": "/home/thales/Projetos/ClientVendorAuth/ClientVendorAuth/ClientVendorAuth.csproj",
+  "expectedPackageFiles": [
+    "/home/thales/.nuget/packages/microsoft.dotnet.ilcompiler/10.0.9/microsoft.dotnet.ilcompiler.10.0.9.nupkg.sha512",
+    "/home/thales/.nuget/packages/microsoft.net.illink.tasks/10.0.9/microsoft.net.illink.tasks.10.0.9.nupkg.sha512",
+    "/home/thales/.nuget/packages/vendorauthentication/1.1.0/vendorauthentication.1.1.0.nupkg.sha512",
+    "/home/thales/.nuget/packages/microsoft.netcore.app.runtime.linux-x64/10.0.9/microsoft.netcore.app.runtime.linux-x64.10.0.9.nupkg.sha512",
+    "/home/thales/.nuget/packages/microsoft.aspnetcore.app.runtime.linux-x64/10.0.9/microsoft.aspnetcore.app.runtime.linux-x64.10.0.9.nupkg.sha512",
+    "/home/thales/.nuget/packages/microsoft.netcore.app.runtime.nativeaot.linux-x64/10.0.9/microsoft.netcore.app.runtime.nativeaot.linux-x64.10.0.9.nupkg.sha512",
+    "/home/thales/.nuget/packages/runtime.linux-x64.microsoft.dotnet.ilcompiler/10.0.9/runtime.linux-x64.microsoft.dotnet.ilcompiler.10.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
